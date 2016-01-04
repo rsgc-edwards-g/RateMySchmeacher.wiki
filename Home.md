@@ -5,6 +5,7 @@ Shmee provides instant, meaningful feedback from students to teachers. This give
 ### Students
 - Class by class rating system
 - Schedule
+
 ### Shmeeachers
 - Ability to view ratings for each class
 - Graph of each category over the past day, week, month, or school year
